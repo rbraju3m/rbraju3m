@@ -12,12 +12,12 @@
 <rect x="268.8" y="148" width="92.0" height="28" rx="14" fill="#f1e05a" opacity="0.16"/>
 <rect x="268.8" y="148" width="92.0" height="28" rx="14" fill="none" stroke="#f1e05a" opacity="0.5"/>
 <text x="314.8" y="166" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#f1e05a" text-anchor="middle">JavaScript</text>
-<rect x="370.8" y="148" width="46.4" height="28" rx="14" fill="#e34c26" opacity="0.16"/>
-<rect x="370.8" y="148" width="46.4" height="28" rx="14" fill="none" stroke="#e34c26" opacity="0.5"/>
-<text x="394.0" y="166" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#e34c26" text-anchor="middle">HTML</text>
-<rect x="427.2" y="148" width="92.0" height="28" rx="14" fill="#3178c6" opacity="0.16"/>
-<rect x="427.2" y="148" width="92.0" height="28" rx="14" fill="none" stroke="#3178c6" opacity="0.5"/>
-<text x="473.2" y="166" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#3178c6" text-anchor="middle">TypeScript</text>
+<rect x="370.8" y="148" width="92.0" height="28" rx="14" fill="#3178c6" opacity="0.16"/>
+<rect x="370.8" y="148" width="92.0" height="28" rx="14" fill="none" stroke="#3178c6" opacity="0.5"/>
+<text x="416.8" y="166" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#3178c6" text-anchor="middle">TypeScript</text>
+<rect x="472.8" y="148" width="46.4" height="28" rx="14" fill="#e34c26" opacity="0.16"/>
+<rect x="472.8" y="148" width="46.4" height="28" rx="14" fill="none" stroke="#e34c26" opacity="0.5"/>
+<text x="496.0" y="166" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#e34c26" text-anchor="middle">HTML</text>
 <rect x="529.2" y="148" width="54.0" height="28" rx="14" fill="#f7523f" opacity="0.16"/>
 <rect x="529.2" y="148" width="54.0" height="28" rx="14" fill="none" stroke="#f7523f" opacity="0.5"/>
 <text x="556.2" y="166" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600" fill="#f7523f" text-anchor="middle">Blade</text>
