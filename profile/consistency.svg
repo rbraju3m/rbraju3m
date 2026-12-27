@@ -13,12 +13,12 @@
 <rect x="199.0" y="122.8" width="40.0" height="101.2" rx="5" fill="url(#cbar)"><title>6-10 contributions: 49 days</title></rect>
 <text x="219.0" y="114.83870967741936" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" font-weight="600" fill="#eaf6ff" text-anchor="middle">49</text>
 <text x="219.0" y="246" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#8b88a8" text-anchor="middle">6-10</text>
-<rect x="270.6" y="112.5" width="40.0" height="111.5" rx="5" fill="url(#cbar)"><title>11-20 contributions: 54 days</title></rect>
-<text x="290.6" y="104.51612903225806" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" font-weight="600" fill="#eaf6ff" text-anchor="middle">54</text>
+<rect x="270.6" y="110.5" width="40.0" height="113.5" rx="5" fill="url(#cbar)"><title>11-20 contributions: 55 days</title></rect>
+<text x="290.6" y="102.45161290322581" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" font-weight="600" fill="#eaf6ff" text-anchor="middle">55</text>
 <text x="290.6" y="246" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#8b88a8" text-anchor="middle">11-20</text>
 <rect x="342.2" y="96.0" width="40.0" height="128.0" rx="5" fill="url(#cbar)"><title>21+ contributions: 62 days</title></rect>
 <text x="362.2" y="88.0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" font-weight="600" fill="#eaf6ff" text-anchor="middle">62</text>
 <text x="362.2" y="246" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#8b88a8" text-anchor="middle">21+</text>
 <line x1="40" y1="227" x2="398" y2="227" stroke="#2b2740"/>
-<text x="38" y="274" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#8b88a8">248 active days &#183; 117 quiet &#183; 68% of the year active</text>
+<text x="38" y="274" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#8b88a8">249 active days &#183; 116 quiet &#183; 68% of the year active</text>
 </svg>
